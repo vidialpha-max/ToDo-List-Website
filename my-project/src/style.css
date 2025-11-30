@@ -1,0 +1,40 @@
+body {
+  background: #f1f1f1;
+  font-family: Arial;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.container {
+  background: white;
+  padding: 20px;
+  width: 350px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+#todo-list {
+  margin-top: 20px;
+  padding: 0;
+}
+
+#todo-list li {
+  list-style: none;
+  background: #eee;
+  padding: 10px;
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 5px;
+}
+
+button.danger {
+  background: red;
+  color: white;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  margin-top: 20px;
+  border-radius: 5px;
+}
